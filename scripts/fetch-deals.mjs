@@ -1,3 +1,4 @@
+import fetch from 'node-fetch';
 #!/usr/bin/env node
 /**
  * Mergelytics – RSS → Enriched deals JSON
